@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: trusting-keshav-5d426de51c-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: trusting-keshav-5d426de51c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
